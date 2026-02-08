@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+
+# Deep Learning Models
+*.h5
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Datasets
+data/
+dataset/
+*.zip
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
